@@ -1,0 +1,27 @@
+# --- Phase 1: Data Processing & Database ---
+pandas
+numpy
+neo4j>=5.0.0
+tqdm
+python-dotenv
+
+# --- Phase 2: Graph Neural Networks (AI Models) ---
+# Note: This installs the CPU version of PyTorch by default. 
+# If you have an NVIDIA GPU, you may need to install torch manually.
+torch
+torch-geometric
+scikit-learn
+matplotlib
+
+# --- Phase 3: GenAI & Agents ---
+langchain
+langchain-community
+langchain-google-genai
+langgraph
+duckduckgo-search  # For the Scout Agent (Web Search)
+
+# --- Phase 4: Backend API ---
+fastapi
+uvicorn
+pydantic
+requests
